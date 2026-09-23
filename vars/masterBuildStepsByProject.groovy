@@ -202,7 +202,9 @@ class masterBuildStepsByProject implements Serializable {
 			case "MasterBuildReleaseV26_9":
                 buildSteps = getMasterBuildReleaseV26_9();
                 break	
-				
+			case "MasterBuildReleaseV26_10":
+                buildSteps = getMasterBuildReleaseV26_10();
+                break	
             default:
                 buildSteps.add("MasterBuildNotDefined");
                 break
@@ -953,6 +955,21 @@ class masterBuildStepsByProject implements Serializable {
 		//// Commented deployments can be re-added if the customer/environment must be included.
 	
 		buildItems.add("Deploy-Release-Police-Exaxe-Single-V26.9");
+		buildItems.add("DeletePackages");
+		buildItems.add("ClearNuGetCachePackages");
+		
+		return buildItems;		
+	}	
+	
+	private List<String> getMasterBuildReleaseV26_10(){
+		List<String> buildItems = getMasterBuildV2ReleaseVXX_X("26.10");
+	
+		//// Commented deployments can be re-added if the customer/environment must be included.
+	
+		buildItems.add("Deploy-Release-Hansard-Exaxe-Single-V26.10");
+		buildItems.add("Deploy-Release-Hansard-Exaxe-Multi-V26.10");
+		buildItems.add("Deploy-Release-Hansard-Multi-V26.10");
+		buildItems.add("Deploy-Release-Hansard-Single-V26.10");
 		buildItems.add("DeletePackages");
 		buildItems.add("ClearNuGetCachePackages");
 		
