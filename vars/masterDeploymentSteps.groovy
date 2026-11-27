@@ -152,7 +152,6 @@ class masterDeploymentSteps implements Serializable {
 		List apiProjects03 = new ArrayList<String>();
 		apiProjects03.add("Exaxe.AdminPlus-WebAPI");
 		apiProjects03.add("Exaxe.Users-WebAPI");
-		apiProjects03.add("Exaxe.LifePlus-WebAPI");
 		deploySteps.add(getWebApiSteps(apiProjects03));
 
 		//// Fourth list with Web API projects that will be triggered in parallel 
@@ -173,6 +172,10 @@ class masterDeploymentSteps implements Serializable {
 		apiProjects06.add("Exaxe.Document-WebAPI");
 		apiProjects06.add("Exaxe.Aggregate-WebAPI");
 		deploySteps.add(getWebApiSteps(apiProjects06));
+
+		List apiProjects07 = new ArrayList<String>();
+		apiProjects07.add("Exaxe.LifePlus-WebAPI");
+		deploySteps.add(getWebApiSteps(apiProjects07));
 
 		//// ********************** WEB API - END **********************
 
