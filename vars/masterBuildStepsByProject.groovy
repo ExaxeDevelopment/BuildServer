@@ -205,6 +205,9 @@ class masterBuildStepsByProject implements Serializable {
 			case "MasterBuildReleaseV26_10":
                 buildSteps = getMasterBuildReleaseV26_10();
                 break	
+			case "MasterBuildReleaseV27_1":
+                buildSteps = getMasterBuildReleaseV27_1();
+                break	
             default:
                 buildSteps.add("MasterBuildNotDefined");
                 break
@@ -970,6 +973,22 @@ class masterBuildStepsByProject implements Serializable {
 		buildItems.add("Deploy-Release-Hansard-Exaxe-Multi-V26.10");
 		buildItems.add("Deploy-Release-Hansard-Multi-V26.10");
 		buildItems.add("Deploy-Release-Hansard-Single-V26.10");
+		buildItems.add("DeletePackages");
+		buildItems.add("ClearNuGetCachePackages");
+		
+		return buildItems;		
+	}	
+	
+	private List<String> getMasterBuildReleaseV27_1(){
+		List<String> buildItems = getMasterBuildV2ReleaseVXX_X_2("27.1");
+	
+		//// Commented deployments can be re-added if the customer/environment must be included.
+	
+		buildItems.add("Deploy-Release-Hansard-Exaxe-Single-V27.1");
+		buildItems.add("Deploy-Release-Hansard-Exaxe-Multi-V27.1");
+		buildItems.add("Deploy-Release-Hansard-Multi-V27.1");
+		buildItems.add("Deploy-Release-Hansard-Single-V27.1");
+		buildItems.add("Deploy-Release-Hansard-Automation-V27.1");
 		buildItems.add("DeletePackages");
 		buildItems.add("ClearNuGetCachePackages");
 		
