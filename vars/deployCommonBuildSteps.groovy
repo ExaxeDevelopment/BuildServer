@@ -32,6 +32,10 @@ class deployCommonBuildSteps implements Serializable {
                 def deployRelease_HansardV2Class = new deployRelease_HansardV2();
 				commonDeploySteps = deployRelease_HansardV2Class.getDeploySteps();
                 break			
+			case "DeployRelease_HansardV3":
+                def deployRelease_HansardV3Class = new deployRelease_HansardV3();
+				commonDeploySteps = deployRelease_HansardV3Class.getDeploySteps();
+                break			
 			case "DeployRelease_OneFamily":
                 def deployRelease_OneFamilyClass = new deployRelease_OneFamily();
 				commonDeploySteps = deployRelease_OneFamilyClass.getDeploySteps();
