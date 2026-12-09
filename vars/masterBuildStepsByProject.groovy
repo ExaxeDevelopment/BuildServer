@@ -967,6 +967,7 @@ class masterBuildStepsByProject implements Serializable {
 	private List<String> getMasterBuildReleaseV26_10(){
 		List<String> buildItems = getMasterBuildV2ReleaseVXX_X("26.10");
 	
+		buildItems.add("Build-Hansard.Portals-Release-V26.10"); 	
 		//// Commented deployments can be re-added if the customer/environment must be included.
 	
 		buildItems.add("Deploy-Release-Hansard-Exaxe-Single-V26.10");
