@@ -990,7 +990,7 @@ class masterBuildStepsByProject implements Serializable {
 		buildItems.add("Deploy-Release-Hansard-Exaxe-Multi-V27.1");
 		buildItems.add("Deploy-Release-Hansard-Multi-V27.1");
 		buildItems.add("Deploy-Release-Hansard-Single-V27.1");
-		buildItems.add("Deploy-Release-Hansard-Automation-V27.1");
+		//// buildItems.add("Deploy-Release-Hansard-Automation-V27.1");
 		buildItems.add("DeletePackages");
 		buildItems.add("ClearNuGetCachePackages");
 		
