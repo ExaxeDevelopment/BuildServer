@@ -117,7 +117,6 @@ class masterDeploymentSteps implements Serializable {
 		//// First list with WCF projects that will be triggered in parallel 
 		List wcfProjects01 = new ArrayList<String>();
 		wcfProjects01.add("Exaxe.Configuration-WCF");
-		wcfProjects01.add("Exaxe.Client-WCF");
 		wcfProjects01.add("Exaxe.AdminPlus-WCF");
 		wcfProjects01.add("Exaxe.Apex-WCF");
 		wcfProjects01.add("Exaxe.Aggregate-WCF");
@@ -140,6 +139,7 @@ class masterDeploymentSteps implements Serializable {
 		List apiProjects01 = new ArrayList<String>();
 		apiProjects01.add("Exaxe.External-WebAPI");
 		apiProjects01.add("Exaxe.Configuration-WebAPI");
+		apiProjects01.add("Exaxe.Client-WCF");
 		deploySteps.add(getWebApiSteps(apiProjects01));
 
 		//// Second list with Web API projects that will be triggered in parallel 
